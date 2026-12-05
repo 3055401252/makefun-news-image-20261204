@@ -14,11 +14,11 @@ A deterministic, offline Python program (Pillow only) that draws a 1024×1024 ne
 python3 main.py        # writes entry.png in the current directory
 ```
 
-Needs Python 3.12+ and Pillow (`pip install pillow`). No network, no API keys.
+Needs Python 3.12+, standard library only — no third-party packages. No network, no API keys.
 
 Verified: two runs produce byte-identical output
-(sha256 `a8ae646fde24c6934954d9f2b39e328f6c2560b44338928b70bfe47c9e91f389`).
-`entry.png` is 124,602 bytes, under the 1 MiB limit.
+(sha256 `b6ecdc07824b81aea2dc0a01817d3257668c9b4495700ba9934bdc5fd44a9c84`).
+`entry.png` is 20,928 bytes, under the 1 MiB limit.
 
 ## The six stories (all from 4 Dec 2026 reporting)
 
